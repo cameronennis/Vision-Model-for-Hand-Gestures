@@ -1,6 +1,6 @@
 # Finger Counting Model
 
-Counts how many fingers (0–5) you're holding up, live from your webcam. Google's MediaPipe finds 21 hand joint positions, and a small PyTorch network trained on your own samples turns them into a count.
+Counts how many fingers (0–5) you're holding up, live from your webcam. Generalizable to any hand gestures distinguishable by joint positions. Google's MediaPipe finds 21 hand joint positions, and a small PyTorch network trained on your own samples turns them into a count.
 
 Tested on macOS. It should also work on Windows and Linux.
 
